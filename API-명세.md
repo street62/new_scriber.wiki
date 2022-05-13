@@ -4,7 +4,7 @@
 ### GET /{`sourceId`}
 `sourceId`에 해당하는 소스의 글들을 불러옵니다.
 
-### DELETE /{`sourceId`}
+### PATCH /{`sourceId`}
 `sourceId`에 해당하는 소스를 구독 목록에서 삭제합니다.
 
 ### GET /all
